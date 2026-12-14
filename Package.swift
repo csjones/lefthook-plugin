@@ -34,8 +34,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "lefthook",
-            url: "https://github.com/csjones/lefthook-plugin/releases/download/2.3.2/lefthook.artifactbundle.zip",
-            checksum: "5bc1a28907f7ed9d00dcf4492ee560409519a13defb63fe1603057691b0750bd"
+            url: "https://github.com/csjones/lefthook-plugin/releases/download/2.3.3/lefthook.artifactbundle.zip",
+            checksum: "42e366aded8f5429b16b94b7d9098c558ea8ba895b349de3f68555729f1f706c"
         ),
     ],
     swiftLanguageVersions: [.v5]
